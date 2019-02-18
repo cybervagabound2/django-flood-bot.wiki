@@ -1,5 +1,5 @@
-#Install latest Python
-`# pre-requirements`  
+#Install latest Python  
+pre-requirements  
 `$ sudo apt-get update`  
 `$ sudo apt-get upgrade`  
 `$ sudo apt-get dist-upgrade`  
@@ -9,7 +9,7 @@
 `$ sudo apt-get install libssl-dev openssl`  
 `$ sudo apt-get install libffi-dev libpq-dev`  
   
-`# get CPython, compile and install`  
+get CPython, compile and install  
 `$ cd ~/.`  
 `$ git clone https://github.com/python/cpython`  
 `$ cd cpython`  
