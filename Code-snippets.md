@@ -1,4 +1,4 @@
-#Install latest Python  
+# Install latest Python  
 pre-requirements  
 `$ sudo apt-get update`  
 `$ sudo apt-get upgrade`  
