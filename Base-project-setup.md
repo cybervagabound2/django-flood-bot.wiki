@@ -48,7 +48,6 @@ openssl req -newkey rsa:2048 -sha256 -nodes -keyout private.key -x509 -days 3650
 `sudo vim /etc/nginx/sites-available/django_flood`
 
 Пример конфига:
-```
 upstream django {
     server 127.0.0.1:8000;
 }
@@ -72,7 +71,7 @@ server {
         proxy_redirect off;
     }
 }
-```
+
 создаем ln
 `sudo ln -s /etc/nginx/sites-available/django_flood /etc/nginx/sites-enable/django_flood`
 `sudo service nginx restart`
