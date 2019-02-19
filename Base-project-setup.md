@@ -12,7 +12,9 @@ sudo apt-get install libffi-dev
 cd cpython
 ./configure
 make
-sudo make altinstall```
+sudo make altinstall
+```
+
 3. Устанавливаем nginx
 `sudo apt install nginx`
 4. Устанавливаем PostgreSQL
