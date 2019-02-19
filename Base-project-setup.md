@@ -60,7 +60,9 @@ https://pastebin.com/QMCyviNM
 `curl -F "url=https://<YOURDOMAIN.EXAMPLE>/it_robot/<TOKEN>" -F "certificate=@<YOURCERTIFICATE>.pem" https://api.telegram.org/bot<YOURTOKEN>/setWebhook`
 
 Производим миграции
-`python manage.py makemigrations`
-`python manage.py migrate`
+```
+python manage.py makemigrations
+python manage.py migrate
+```
 Запускаем сервер
 `python manage.py runserver`
